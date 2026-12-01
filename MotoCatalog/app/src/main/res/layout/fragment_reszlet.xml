@@ -1,0 +1,78 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EDF2F7"
+    android:fillViewport="true">
+
+ <androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:padding="16dp">
+
+  <ImageView
+      android:id="@+id/reszletKep"
+      android:layout_width="0dp"
+      android:layout_height="190dp"
+      android:padding="10dp"
+      android:background="@drawable/kartya_hatter"
+      android:scaleType="fitCenter"
+      android:contentDescription="Motor képe"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <TextView
+      android:id="@+id/reszletNev"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:textColor="#24354B"
+      android:textSize="23sp"
+      android:textStyle="bold"
+      app:layout_constraintTop_toBottomOf="@id/reszletKep"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <TextView
+      android:id="@+id/reszletCim"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="18dp"
+      android:layout_marginBottom="8dp"
+      android:text="Motor adatai"
+      android:textColor="#24354B"
+      android:textSize="17sp"
+      android:textStyle="bold"
+      app:layout_constraintTop_toBottomOf="@id/reszletNev"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <TextView
+      android:id="@+id/reszletAdatok"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:background="@drawable/adat_hatter"
+      android:padding="16dp"
+      android:textColor="#394A5E"
+      android:textSize="15sp"
+      android:lineSpacingExtra="7dp"
+      app:layout_constraintTop_toBottomOf="@id/reszletCim"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <Button
+      android:id="@+id/kedvencGomb"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="18dp"
+      android:text="Hozzáadás a kedvencekhez"
+      app:layout_constraintTop_toBottomOf="@id/reszletAdatok"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+ </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
